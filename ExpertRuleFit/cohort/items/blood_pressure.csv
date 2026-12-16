@@ -1,0 +1,10 @@
+origin_table,concept_id,concept_name,item,unit
+measurement,21490852,Invasive Mean blood pressure,ABP gemiddeld,mmHg
+measurement,21490853,Invasive Systolic blood pressure,ABP systolisch,mmHg
+measurement,21490851,Invasive Diastolic blood pressure,ABP diastolisch,mmHg
+measurement,21492239,Systolic blood pressure by Noninvasive,Niet invasieve bloeddruk systolisch,mmHg
+measurement,21492241,Mean blood pressure by Noninvasive,Niet invasieve bloeddruk gemiddeld,mmHg
+measurement,21492240,Diastolic blood pressure by Noninvasive,Niet invasieve bloeddruk diastolisch,mmHg
+measurement,21490852,Invasive Mean blood pressure,ABP gemiddeld II,mmHg
+measurement,21490853,Invasive Systolic blood pressure,ABP systolisch II,mmHg
+measurement,21490851,Invasive Diastolic blood pressure,ABP diastolisch II,mmHg

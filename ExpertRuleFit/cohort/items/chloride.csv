@@ -1,0 +1,5 @@
+origin_table,concept_id,concept_name,item,unit
+measurement,3018572,Chloride [Moles/volume] in Blood,Cl (onv.ISE) (bloed),mmol/l
+measurement,3014576,Chloride [Moles/volume] in Serum or Plasma,Chloor (bloed),mmol/l
+measurement,3018572,Chloride [Moles/volume] in Blood,Chloor Astrup,mmol/l
+measurement,3014576,Chloride [Moles/volume] in Serum or Plasma,Chloor,mmol/l

@@ -1,0 +1,21 @@
+id,term,kind,status,variables
+R01,map_frac_lt65 > 0.33,rule,core,map_frac_lt65
+R02,uo_run_lt05 >= 4,rule,core,uo_run_lt05
+R03,egfr_base < 60,rule,core,egfr_base
+R04,cr_ratio >= 1.25,rule,core,cr_ratio
+R05,lac_max > 2,rule,core,lac_max
+R06,nee_max >= 0.25,rule,core,nee_max
+R08,map_twa < 73,rule,core,map_twa
+R09,hes_given == 1,rule,core,hes_given
+R14,surgery_cardiac == 1,rule,core,surgery_cardiac
+R17,map_twa >= 75 & lac_last <= 2 & nee_end < 0.1,rule,core,map_twa lac_last nee_end
+R18,uo_mean >= 1 & cr_delta <= 0,rule,core,uo_mean cr_delta
+R27,lac_max >= 4,rule,core,lac_max
+R29,nephrotox_48h == 1,rule,core (or nephrotox_48h_noproph: open),nephrotox_48h
+R32,inotrope_any == 1,rule,core,inotrope_any
+X01,therapeutic_abx == 1,rule,core (sepsis proxy next to R29),therapeutic_abx
+L01,age_mid,linear,core,age_mid
+R12,cl_delta >= 5,rule,optional,cl_delta
+R20,cl_max >= 110,rule,optional,cl_max
+R21,mpp_mean < 60,rule,optional,mpp_mean
+R22,cvp_mean > 12,rule,optional,cvp_mean

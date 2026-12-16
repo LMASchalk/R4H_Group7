@@ -1,0 +1,4 @@
+origin_table,concept_id,concept_name,item,unit
+measurement,3020564,Creatinine [Moles/volume] in Serum or Plasma,Kreatinine (bloed),µmol/l
+measurement,3020564,Creatinine [Moles/volume] in Serum or Plasma,Kreatinine,µmol
+measurement,3020564,Creatinine [Moles/volume] in Serum or Plasma,KREAT enzym. (bloed),µmol/l

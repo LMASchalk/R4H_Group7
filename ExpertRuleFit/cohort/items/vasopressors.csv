@@ -1,0 +1,8 @@
+origin_table,concept_id,concept_name,item,unit
+drug_exposure,2907531,50 ML norepinephrine 0.2 MG/ML Injection,Noradrenaline (Norepinefrine) (2. Spuitpompen),
+drug_exposure,36411287,50 ML Dopamine 4 MG/ML Injectable Solution,Dopamine (Inotropin) (2. Spuitpompen),
+drug_exposure,19076867,epinephrine 0.1 MG/ML Injectable Solution,Adrenaline (Epinefrine) (2. Spuitpompen),
+drug_exposure,40038600,epinephrine Injectable Solution,Adrenaline (Epinefrine) (Injecties Circulatie/Diuretica),
+drug_exposure,40102804,terlipressin Injectable Solution,Terlipressine (Glypressin) (2. Spuitpompen),
+drug_exposure,40074086,phenylephrine Injectable Solution,Fenylefrine (2. Spuitpompen),
+drug_exposure,40102804,terlipressin Injectable Solution,Terlipressine (Glypressin) (Injecties Circulatie/Diuretica),

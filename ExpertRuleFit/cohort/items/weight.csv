@@ -1,0 +1,5 @@
+origin_table,concept_id,concept_name,item,unit
+measurement,3023166,Body weight Stated,weight,kg
+measurement,3026600,Body weight Estimated,weight,kg
+measurement,3025315,Body weight,weight,kg
+measurement,3013762,Body weight Measured,weight,kg

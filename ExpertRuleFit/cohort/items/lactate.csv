@@ -1,0 +1,4 @@
+origin_table,concept_id,concept_name,item,unit
+measurement,3047181,Lactate [Moles/volume] in Blood,Lactaat (bloed),mmol/l
+measurement,3014111,Lactate [Moles/volume] in Serum or Plasma,Laktaat,mmol/l
+measurement,3047181,Lactate [Moles/volume] in Blood,Laktaat Astrup,mmol/l

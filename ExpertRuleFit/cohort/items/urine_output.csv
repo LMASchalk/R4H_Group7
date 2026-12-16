@@ -1,0 +1,10 @@
+origin_table,concept_id,concept_name,item,unit
+measurement,3014315,Urine output,UrineCAD,ml
+measurement,3014315,Urine output,UrineSupraPubis,ml
+measurement,3007123,Urine output --post void,UrineSpontaan,ml
+measurement,3014315,Urine output,UrineUP,ml
+measurement,21491173,Urine output measured by nephrostomy,Nefrodrain re Uit,ml
+measurement,21491173,Urine output measured by nephrostomy,Nefrodrain li Uit,ml
+measurement,3014315,Urine output,UrineIncontinentie,ml
+measurement,3014315,Urine output,UrineSplint Re,ml
+measurement,3014315,Urine output,UrineSplint Li,ml
